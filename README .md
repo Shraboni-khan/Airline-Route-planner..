@@ -17,4 +17,4 @@ g++ main.cpp -o app
 - Dijkstra Algorithm
 
 ## Author
-Shraboni Khan
+Shraboni , Munia ,Afia
